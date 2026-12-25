@@ -54,7 +54,8 @@ def _load_toml(path: Path) -> dict[str, Any]:
 
 
 def _requirement_parts(requirement: str) -> tuple[str, str]:
-    compact = requirement.strip().replace(" ", "")
+    # Environment markers are stored separately from the specifier in uv.lock.
+    compact = requirement.partition(";")[0].replace(" ", "")
     for separator in ("==", ">="):
         if separator in compact:
             name, spec = compact.split(separator, 1)

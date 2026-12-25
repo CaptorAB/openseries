@@ -7,7 +7,8 @@ This directory contains the documentation for the openseries project, built usin
 ### Prerequisites
 
 From the repository root, install the documentation dependencies from the
-lockfile (requires the pinned uv version used in `Makefile` / CI):
+lockfile (requires Python 3.13 or later and the pinned uv version used in
+`Makefile` / CI):
 
 ```bash
 uv sync --locked --extra docs
