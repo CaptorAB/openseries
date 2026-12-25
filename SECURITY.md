@@ -31,6 +31,8 @@ vulnerabilities.
   jobs still report success so required checks are not left pending.
 - **CodeQL** full analysis runs on pull requests that change Python sources and
   on a weekly schedule; it is not repeated on every push to `master`.
+- **zizmor** audits run on pull requests that change `.github/` and on a weekly
+  schedule, which keeps the code scanning results for `master` up to date.
 - **Documentation** is published at
   [openseries.readthedocs.io](https://openseries.readthedocs.io/) (the URL in
   PyPI and conda-forge metadata) and also deployed to GitHub Pages by
